@@ -24,7 +24,6 @@ Proyecto realizado con fines educativos y de práctica en desarrollo backend y t
 - Validación básica de datos de entrada
 - Respuestas en formato JSON
 
----
 
   Estructura del proyecto
 
