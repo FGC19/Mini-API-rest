@@ -6,8 +6,7 @@ Permite crear y listar usuarios mediante endpoints HTTP, utilizando persistencia
 Proyecto realizado con fines educativos y de práctica en desarrollo backend y testing de APIs.
 
 
-
-  Tecnologías utilizadas
+Tecnologías utilizadas
 
 - Python 3
 - Flask
@@ -16,7 +15,7 @@ Proyecto realizado con fines educativos y de práctica en desarrollo backend y t
 - Git / GitHub
 
 
-  Funcionalidades
+Funcionalidades
 
 - Crear usuarios mediante endpoint POST
 - Listar usuarios mediante endpoint GET
@@ -25,7 +24,7 @@ Proyecto realizado con fines educativos y de práctica en desarrollo backend y t
 - Respuestas en formato JSON
 
 
-  Estructura del proyecto
+Estructura del proyecto
 
 - app.py
 - users.db
